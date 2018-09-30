@@ -16,6 +16,8 @@ I drilled 3 holes in three test coupons: 0.4, 0.6 and 0.8mm. I then ignored ever
 
 For this test I used an Eleksmaker A3 2.5W 405nm laser, and I controlled it with the amazing program LaserWeb4. 
 
+####WARNING#### The laser goggles that come with the Eleksmaker are useless and will not protect your eyes to any degree. I bought a few of DragonLasers' LSG02 goggles; at the time
+
 I made up a 4x4mm raster scan pattern and a 1mm paste stencil. I used 0.9mm thick FR4; previous testing had shown that hole aspect ratio is pretty critical.
 
 I first tried simply filling the hole with solder paste; applying a drop and then squeegeeing it into the holes. I then raster scanned the laser over the hole:
