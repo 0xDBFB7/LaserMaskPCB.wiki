@@ -26,6 +26,6 @@ I first tried simply filling the hole with solder paste; applying a drop and the
 * 200mm/min, 100%: Solder melted, but not conglomerated yet.
 * 100mm/min, 100%: Solder more consolidated.
 
- 
+ The thermal mass of the copper below the soldered section seems to be important.
 
 
