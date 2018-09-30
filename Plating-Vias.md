@@ -10,3 +10,7 @@ You might think - as I did - that laser soldering requires high power lasers - e
 
 Since most of the best solutions involve lasers.
 
+### Test 1
+
+I drilled 3 holes in three test coupons: 0.4, 0.6 and 0.8mm. I then ignored everything except 0.4mm.
+
