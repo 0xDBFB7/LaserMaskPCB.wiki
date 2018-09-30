@@ -6,7 +6,7 @@ One of the main difficulties in producing PCBs at home is the necessity of plati
 
 So, what do we do? I experimented with simply reflowing solder paste in a drilled hole, in an attempt to bridge the two copper layers; however, the result was almost always that the solder just leaked out the bottom.
 
-You might think - as I did - that laser soldering requires high power lasers - especially since solder would seem to be a worst-case scenario, what with its reflectivity and whatnot. However, while trying to figure out easy ways to solder piezo disks, I stumbled across a paper on laser soldering piezo ceramics with a 20-watt co2 laser, and tried the process with my 2.5W diode laser. It works brilliantly - pun intended.
+You might think - as I did - that laser soldering requires high power lasers - especially since solder would seem to be a worst-case scenario, what with its reflectivity and whatnot. However, I stumbled across a paper on laser soldering piezo ceramics with a 20-watt co2 laser, and tried the process with my 2.5W diode laser. It works brilliantly - pun intended.
 
 Since most of the best solutions involve lasers.
 
