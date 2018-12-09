@@ -14,9 +14,9 @@ Since most of the best solutions involve lasers.
 
 I drilled 3 holes in three test coupons: 0.4, 0.6 and 0.8mm. I then ignored everything except 0.4mm. I verified that the top and bottom of all three were not connected.
 
-For this test I used an Eleksmaker A3 2.5W 405nm laser, and I controlled it with the amazing program LaserWeb4. 
+For this test I used an Eleksmaker A3 2.5W 405nm laser, controlled by the amazing LaserWeb4. 
 
-####WARNING#### The laser goggles that come with the Eleksmaker are useless and will not protect your eyes to any degree. I bought a few of DragonLasers' LSG02 goggles; at the time
+####WARNING#### The laser goggles that come with the Eleksmaker are useless and will not protect your eyes to any degree. I recommend DragonLasers' LSG02 series.
 
 I made up a 4x4mm raster scan pattern and a 1mm paste stencil. I used 0.9mm thick FR4; previous testing had shown that hole aspect ratio is pretty critical.
 
